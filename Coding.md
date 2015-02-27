@@ -12,5 +12,12 @@ To run the test suite, you need PHPUnit. Go to the project root and run:
 $ phpunit
 ```
 
-Test coverage is one of the areas that need some improvement. But it's been significantly improved during the past months. Every single one of the more recent PRs has 100% code coverage. Current coverage output is included in travis build status. Locally, it can also be obtained by running `phpunit --coverage-html=build/coverage`. It's our preferred workflow to check the resulting `build/coverage/index.html` for coverage results (test driven development) and improve where necessary.
+Test coverage is one of the areas that have seen some significant improvement during the past months. Every single one of the more recent PRs has 100% code coverage. Current coverage output is included in Travis build status.
 
+Locally, it can also be obtained by running the following command:
+
+```
+$ phpunit --coverage-html=build/coverage
+```
+
+It's our preferred workflow to check the resulting `build/coverage/index.html` for coverage results (test driven development) and improve where necessary.
